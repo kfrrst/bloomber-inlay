@@ -1,5 +1,6 @@
 {
   "version": "2",
+  "profile": {"name": "S6 Operational"},
   "notes": "Bloomber S6 operational Inter substitution. Use on: product UI, dashboard, forms, status text, table cells, MDE_02 direction 04 Tom Sachs Studio Sign (operational cascade). Inter Regular → Söhne Mono Buch (operational body). Inter Bold → Söhne Mono Halbfett (≥24pt operational cascade) or Söhne Mono Kräftig (<24pt small caps + body emphasis). Inter Italic → Tiempos Text Italic. Includes Direction F fallback chain (JetBrains Mono / Newsreader / IBM Plex Serif → Klim). Size-aware rules require Tessellate Inlay v2 (PR #6+). Older plugin versions ignore minSize/maxSize and last-declared rule wins (lossy but safe). Klim Order #26050906.",
   "rules": [
     {

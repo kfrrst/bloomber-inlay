@@ -1,5 +1,6 @@
 {
   "version": "2",
+  "profile": {"name": "Direction F (base)"},
   "notes": "Bloomber Inlay canonical font-substitution rules. Direction F (2026-Q2 applied direction) + S6 unambiguous addition (Inter Italic → Tiempos Text Italic). 9 rules total. Size-aware rules require Tessellate Inlay v2 (PR #6+). Older plugin versions ignore minSize/maxSize and last-declared rule wins (lossy but safe). Klim Type Foundry licenses per Klim Order #26050906, installed locally at ~/Library/Fonts/. Run via Plugins → Tessellate → Inlay → Configure Inlay rules… → Upload from JSON file → Save → Apply current page. For Inter Bold/Regular substitution (S6 context-dependent rules) use the companion files: inlay-rules-s6-editorial.json (Direction F, MDE posters, Quarterly, marketing) or inlay-rules-s6-operational.json (product UI, dashboard, D4 Tom Sachs cascade). Those files include these rules plus the Inter set.",
   "rules": [
     {
