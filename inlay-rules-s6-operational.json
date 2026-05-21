@@ -1,0 +1,80 @@
+{
+  "version": "2",
+  "notes": "Bloomber S6 operational Inter substitution. Use on: product UI, dashboard, forms, status text, table cells, MDE_02 direction 04 Tom Sachs Studio Sign (operational cascade). Inter Regular → Söhne Mono Buch (operational body). Inter Bold → Söhne Mono Halbfett (≥24pt operational cascade) or Söhne Mono Kräftig (<24pt small caps + body emphasis). Inter Italic → Tiempos Text Italic. Includes Direction F fallback chain (JetBrains Mono / Newsreader / IBM Plex Serif → Klim). Size-aware rules require Tessellate Inlay v2 (PR #6+). Older plugin versions ignore minSize/maxSize and last-declared rule wins (lossy but safe). Klim Order #26050906.",
+  "rules": [
+    {
+      "fromFamily": "JetBrains Mono",
+      "fromStyle": "Regular",
+      "toFamily": "Söhne Mono",
+      "toStyle": "Buch"
+    },
+    {
+      "fromFamily": "JetBrains Mono",
+      "fromStyle": "Medium",
+      "toFamily": "Söhne Mono",
+      "toStyle": "Kräftig"
+    },
+    {
+      "fromFamily": "JetBrains Mono",
+      "fromStyle": "Bold",
+      "toFamily": "Söhne Mono",
+      "toStyle": "Halbfett"
+    },
+    {
+      "fromFamily": "Newsreader",
+      "fromStyle": "Light",
+      "toFamily": "Tiempos Headline",
+      "toStyle": "Light"
+    },
+    {
+      "fromFamily": "Newsreader",
+      "fromStyle": "Regular",
+      "toFamily": "Tiempos Headline",
+      "toStyle": "Regular"
+    },
+    {
+      "fromFamily": "Newsreader",
+      "fromStyle": "Bold",
+      "toFamily": "Tiempos Headline",
+      "toStyle": "Bold"
+    },
+    {
+      "fromFamily": "IBM Plex Serif",
+      "fromStyle": "Regular",
+      "toFamily": "Tiempos Text",
+      "toStyle": "Regular"
+    },
+    {
+      "fromFamily": "IBM Plex Serif",
+      "fromStyle": "Italic",
+      "toFamily": "Tiempos Text",
+      "toStyle": "Italic"
+    },
+    {
+      "fromFamily": "Inter",
+      "fromStyle": "Regular",
+      "toFamily": "Söhne Mono",
+      "toStyle": "Buch"
+    },
+    {
+      "fromFamily": "Inter",
+      "fromStyle": "Italic",
+      "toFamily": "Tiempos Text",
+      "toStyle": "Italic"
+    },
+    {
+      "fromFamily": "Inter",
+      "fromStyle": "Bold",
+      "minSize": 24,
+      "toFamily": "Söhne Mono",
+      "toStyle": "Halbfett"
+    },
+    {
+      "fromFamily": "Inter",
+      "fromStyle": "Bold",
+      "maxSize": 23,
+      "toFamily": "Söhne Mono",
+      "toStyle": "Kräftig"
+    }
+  ]
+}

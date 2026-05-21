@@ -1,0 +1,88 @@
+{
+  "version": "2",
+  "notes": "Bloomber S6 editorial Inter substitution. Use on: Direction F poster suite, MDE_02 editorial directions (01 OK-RM Letterhead, 02 Apartamento Caption Receipt), Quarterly, paperbacks, letterpress manifesto, About page, marketing long-form. Inter Bold → Tiempos Headline Light (≥96pt wordmark), Tiempos Headline Regular (24-95pt), Tiempos Text Regular (<24pt body emphasis). Inter Regular → Tiempos Text Regular (editorial body). Inter Italic → Tiempos Text Italic. Includes the Direction F fallback chain (JetBrains Mono / Newsreader / IBM Plex Serif → Klim) so this file can be used as the single upload for Direction F files. Size-aware rules require Tessellate Inlay v2 (PR #6+). Older plugin versions ignore minSize/maxSize and last-declared rule wins (lossy but safe). Klim Order #26050906.",
+  "rules": [
+    {
+      "fromFamily": "JetBrains Mono",
+      "fromStyle": "Regular",
+      "toFamily": "Söhne Mono",
+      "toStyle": "Buch"
+    },
+    {
+      "fromFamily": "JetBrains Mono",
+      "fromStyle": "Medium",
+      "toFamily": "Söhne Mono",
+      "toStyle": "Kräftig"
+    },
+    {
+      "fromFamily": "JetBrains Mono",
+      "fromStyle": "Bold",
+      "toFamily": "Söhne Mono",
+      "toStyle": "Halbfett"
+    },
+    {
+      "fromFamily": "Newsreader",
+      "fromStyle": "Light",
+      "toFamily": "Tiempos Headline",
+      "toStyle": "Light"
+    },
+    {
+      "fromFamily": "Newsreader",
+      "fromStyle": "Regular",
+      "toFamily": "Tiempos Headline",
+      "toStyle": "Regular"
+    },
+    {
+      "fromFamily": "Newsreader",
+      "fromStyle": "Bold",
+      "toFamily": "Tiempos Headline",
+      "toStyle": "Bold"
+    },
+    {
+      "fromFamily": "IBM Plex Serif",
+      "fromStyle": "Regular",
+      "toFamily": "Tiempos Text",
+      "toStyle": "Regular"
+    },
+    {
+      "fromFamily": "IBM Plex Serif",
+      "fromStyle": "Italic",
+      "toFamily": "Tiempos Text",
+      "toStyle": "Italic"
+    },
+    {
+      "fromFamily": "Inter",
+      "fromStyle": "Regular",
+      "toFamily": "Tiempos Text",
+      "toStyle": "Regular"
+    },
+    {
+      "fromFamily": "Inter",
+      "fromStyle": "Italic",
+      "toFamily": "Tiempos Text",
+      "toStyle": "Italic"
+    },
+    {
+      "fromFamily": "Inter",
+      "fromStyle": "Bold",
+      "minSize": 96,
+      "toFamily": "Tiempos Headline",
+      "toStyle": "Light"
+    },
+    {
+      "fromFamily": "Inter",
+      "fromStyle": "Bold",
+      "minSize": 24,
+      "maxSize": 95,
+      "toFamily": "Tiempos Headline",
+      "toStyle": "Regular"
+    },
+    {
+      "fromFamily": "Inter",
+      "fromStyle": "Bold",
+      "maxSize": 23,
+      "toFamily": "Tiempos Text",
+      "toStyle": "Regular"
+    }
+  ]
+}
